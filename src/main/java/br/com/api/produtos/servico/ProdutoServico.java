@@ -34,7 +34,7 @@ public class ProdutoServico {
             return new ResponseEntity<RespostaModelo>(rm, HttpStatus.BAD_REQUEST);
         }
         else {
-            return new ResponseEntity<ProdutoModelo>(pr.save(pm), HttpStatus.CREATED)
+            return new ResponseEntity<ProdutoModelo>(pr.save(pm), HttpStatus.CREATED);
         }
     }
 }
